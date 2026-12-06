@@ -34,11 +34,19 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: Find and Replace API Key
+      - name: Find and Replace Google API Key
         uses: jacobtomlinson/gha-find-replace@v2
         with:
           find: "YOUR_GOOGLE_API_KEY"
           replace: ${{ secrets.GOOGLE_API_KEY }}
+          include: "src/environments/**"
+          regex: false
+
+      - name: Find and Supabase Replace API Key
+        uses: jacobtomlinson/gha-find-replace@v2
+        with:
+          find: "YOUR_SUPABASE_API_KEY"
+          replace: ${{ secrets.SUPABASE_API_KEY }}
           include: "src/environments/**"
           regex: false
 
