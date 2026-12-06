@@ -1209,7 +1209,8 @@
         "slug": "guzzlord"
       },
       {
-        "slug": "necrozma"
+        "slug": "necrozma",
+        "shinyLocked": true
       },
       {
         "slug": "magearna",

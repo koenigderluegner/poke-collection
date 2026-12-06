@@ -1143,10 +1143,12 @@
         "slug": "charizard"
       },
       {
-        "slug": "type-null"
+        "slug": "type-null",
+        "shinyLocked": true
       },
       {
-        "slug": "silvally"
+        "slug": "silvally",
+        "shinyLocked": true
       },
       {
         "slug": "larvitar"
