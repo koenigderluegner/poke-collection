@@ -1,6 +1,6 @@
 @use '@angular/material' as mat;
 @use "pokesprite-spritesheet/assets/pokesprite-inventory.css";
-@use "spritesheet.css";
+@use "pokemon-sprites/prebuilts/basic/spritesheet.css";
 
 @include mat.elevation-classes();
 @include mat.app-background();

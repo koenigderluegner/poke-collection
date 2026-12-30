@@ -10,3 +10,4 @@ minimumReleaseAgeExclude:
   - '@supabase/realtime-js@2.110.9'
   - '@supabase/storage-js@2.110.9'
   - '@supabase/supabase-js@2.110.9'
+  - pokemon-sprites@1.1.1
